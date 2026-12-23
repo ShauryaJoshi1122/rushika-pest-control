@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Rushika Pest Control</title>
+  <meta name="description" content="Rushika Pest Control - Professional residential and commercial pest management services. Trustworthy, urgent, and clean treatment for termites, bed bugs, wasps, and more. Book a service today.">
+  
+  <!-- Open Graph / Social Tags -->
+  <meta property="og:title" content="Services | Rushika Pest Control">
+  <meta property="og:description" content="Professional pest control services for homes and businesses. Trustworthy, urgent, and clean treatment solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rushikapestcontrol.com/services.html">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CDN with design tokens configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#374151',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A'
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================= STICKY HEADER ============================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Mark -->
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="8.5" cy="8.5" r="1.5"/>
+          <polyline points="21 15 16 21 10 21"/>
+        </svg>
+        <span class="text-primary text-xl font-bold tracking-tight">Rushika Pest Control</span>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-secondary hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-secondary hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-accent font-medium border-b-2 border-accent">Services</a>
+        <a href="reviews.html" class="text-secondary hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-secondary hover:text-primary transition-colors">Contact</a>
+      </nav>
+      
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2.5 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+          Book Visit
+        </a>
+        <a href="tel:094263 71612" class="inline-flex items-center gap-2 px-4 py-2.5 bg-secondary text-white text-sm font-medium rounded-full hover:bg-primary transition-colors">
+          Call Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================= MOBILE DRAWER ============================= -->
+  <div class="fixed inset-0 z-40 hidden bg-white/95 transition-opacity" id="mobileDrawer">
+    <div class="h-full w-full border-r border-slate-200/50">
+      <div class="p-6 pt-8 flex flex-col gap-6">
+        <a href="index.html" class="text-primary text-xl font-bold">Home</a>
+        <a href="about.html" class="text-secondary hover:text-primary">About</a>
+        <a href="services.html" class="text-accent font-medium">Services</a>
+        <a href="reviews.html" class="text-secondary hover:text-primary">Reviews</a>
+        <a href="contact.html" class="text-accent hover:text-primary">Contact</a>
+        <div class="pt-4 border-t border-slate-200/50">
+          <a href="tel:094263 71612" class="text-primary text-lg font-medium flex items-center gap-2">Call Now</a>
+          <a href="contact.html" class="text-secondary text-sm hover:text-primary">Book Visit</a>
+        </div>
+      </div>
+    </div>
+    <div class="fixed top-0 right-0 h-full w-72 bg-white/95 transform transition-transform duration-300" id="mobileOverlay" onclick="hideMobileMenu()"></div>
+  </div>
+
+  <button onclick="toggleMobileMenu()" class="md:hidden flex items-center gap-2 p-2 rounded-lg hover:bg-slate-100 transition-colors" aria-label="Open menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+
+  <!-- ============================= PAGE HERO ============================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <p class="text-accent text-sm font-medium uppercase tracking-widest mb-6">Our Specialized Services</p>
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-primary leading-tight mb-4">
+          Comprehensive Pest Control Solutions
+        </h1>
+        <p class="text-secondary text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+          Professional treatment for residential and commercial properties. Family-safe methods with long-lasting protection.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+            Book This Service
+          </a>
+          <a href="tel:094263 71612" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/10 transition-colors">
+            Get Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SERVICE CARDS GRID ============================= -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1: Residential Pest Control -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-6">
+            <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Residential Pest Control</p>
+            <h3 class="text-2xl font-bold tracking-tight mb-3">Targeted Home Treatment</h3>
+            <p class="text-slate-600 leading-relaxed">Targeted treatment for ants, cockroaches, and rodents in homes</p>
+            <p class="text-green-600 text-sm font-medium mt-4">Family-safe environment with long-lasting protection</p>
+          </div>
+          <div class="p-6 border-t border-slate-200/50">
+            <a href="contact.html" class="w-full inline-flex items-center justify-center py-2.5 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+              Book This Service
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Termite Inspection -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-6">
+            <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Termite Inspection</p>
+            <h3 class="text-2xl font-bold tracking-tight mb-3">Professional Detection</h3>
+            <p class="text-slate-600 leading-relaxed">Professional detection and barrier treatment for termite prevention</p>
+            <p class="text-green-600 text-sm font-medium mt-4">Structural safety and prevention of costly damage</p>
+          </div>
+          <div class="p-6 border-t border-slate-200/50">
+            <a href="contact.html" class="w-full inline-flex items-center justify-center py-2.5 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+              Book This Service
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Commercial Management -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-6">
+            <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Commercial Management</p>
+            <h3 class="text-2xl font-bold tracking-tight mb-3">Customized Business Plans</h3>
+            <p class="text-slate-600 leading-relaxed">Customized plans for offices, restaurants, and retail spaces</p>
+            <p class="text-green-600 text-sm font-medium mt-4">Compliance with health regulations and business continuity</p>
+          </div>
+          <div class="p-6 border-t border-slate-200/50">
+            <a href="contact.html" class="w-full inline-flex items-center justify-center py-2.5 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+              Book This Service
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4: Wasp & Bee Removal -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-6">
+            <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Wasp & Bee Removal</p>
+            <h3 class="text-2xl font-bold tracking-tight mb-3">Safe Nest Removal</h3>
+            <p class="text-slate-600 leading-relaxed">Safe nest removal and relocation of stinging insects</p>
+            <p class="text-green-600 text-sm font-medium mt-4">Quick resolution and protection from stings</p>
+          </div>
+          <div class="p-6 border-t border-slate-200/50">
+            <a href="contact.html" class="w-full inline-flex items-center justify-center py-2.5 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+              Book This Service
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 5: Bed Bug Extermination -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-6">
+            <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Bed Bug Extermination</p>
+            <h3 class="text-2xl font-bold tracking-tight mb-3">Heat & Chemical Treatment</h3>
+            <p class="text-slate-600 leading-relaxed">Heat and chemical treatments to eliminate bed bug infestations</p>
+            <p class="text-green-600 text-sm font-medium mt-4">Restful sleep and eradication of persistent pests</p>
+          </div>
+          <div class="p-6 border-t border-slate-200/50">
+            <a href="contact.html" class="w-full inline-flex items-center justify-center py-2.5 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+              Book This Service
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 6: Mosquito & Fly Control -->
+        <article class="group border rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-6">
+            <p class="text-accent text-sm font-medium uppercase tracking-widest mb-3">Mosquito & Fly Control</p>
+            <h3 class="text-2xl font-bold tracking-tight mb-3">Outdoor & Indoor</h3>
+            <p class="text-slate-600 leading-relaxed">Outdoor and indoor treatments to reduce breeding sites</p>
+            <p class="text-green-600 text-sm font-medium mt-4">Disease prevention and reduced insect nuisance</p>
+          </div>
+          <div class="p-6 border-t border-slate-200/50">
+            <a href="contact.html" class="w-full inline-flex items-center justify-center py-2.5 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-600 transition-colors">
+              Book This Service
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= 3-STEP PROCESS ============================= -->
+  <section class="py-24 md:py-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-widest mb-4">How It Works</p>
+          <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-6">Simple 3-Step Process</h2>
+          <div>
+            <ol class="list-decimal list-inside space-y-6 text-secondary leading-relaxed">
+              <li class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                    <polyline points="20 6 9 12 20 18"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-medium">Reach Out / Book</p>
+                  <p class="text-sm opacity-80">Contact us via phone or website to schedule your pest control service</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-full bg-secondary/20 flex items-center justify-center flex-shrink-0">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 2a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-medium">Consultation / Visit</p>
+                  <p class="text-sm opacity-80">Our technician visits your property for assessment and customized planning</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="20 6 9 12 20 18"/>
+                    <circle cx="12" cy="12" r="10"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-medium">Quality Delivery & Follow-up</p>
+                  <p class="text-sm opacity-80">Treatment performed with guaranteed results and follow-up monitoring</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Decorative illustration placeholder - keep it simple -->
+          <div class="absolute -inset-6 rounded-3xl bg-primary/5 opacity-30 blur-lg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= INTERACTIVE FAQ ACCORDION ============================= -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-accent text-sm font-medium uppercase tracking-widest mb-4">Frequently Asked Questions</p>
+        <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary">Common Questions</h2>
+      </div>
+      
+      <div class="space-y-3">
+        <!-- FAQ 1 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-surface hover:bg-slate-50 transition-colors active:bg-primary/5" aria-expanded="true">
+            <span class="text-primary font-medium">How quickly can you respond to a pest emergency?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform duration-300">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-content hidden pt-4">
+            <p class="text-secondary leading-relaxed">For urgent pest situations, we offer same-day and next-day service availability. Contact us to discuss your specific emergency, and we'll prioritize your case based on the severity and type of infestation.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-expanded="false">
+            <span class="text-primary font-medium">Are your treatments safe for pets and children?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform duration-300">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-content hidden pt-4">
+            <p class="text-secondary leading-relaxed">Yes, we prioritize family and pet safety. All treatments use EPA-approved, low-toxicity methods. We provide specific safety guidelines for each service, and our technicians explain necessary precautions before treatment.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-expanded="false">
+            <span class="text-primary font-medium">Do you offer guarantees on your pest control services?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform duration-300">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-content hidden pt-4">
+            <p class="text-secondary leading-relaxed">Yes, we stand behind our work. Most residential services include a 90-day warranty period. For commercial contracts, we customize guarantee terms based on the property type and pest pressure. Specific terms are provided at the time of service.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-expanded="false">
+            <span class="text-primary font-medium">How often should I schedule preventive pest control?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform duration-300">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-content hidden pt-4">
+            <p class="text-secondary leading-relaxed">For most homes, quarterly preventive treatments are recommended. Commercial properties may require monthly service depending on industry and risk factors. We'll create a customized prevention schedule during your consultation.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-surface hover:bg-slate-50 transition-colors" aria-expanded="false">
+            <span class="text-primary font medium">What areas do you serve around Vadodara?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform duration-300">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion-content hidden pt-4">
+            <p class="text-secondary leading-relaxed">We serve Vadodara and surrounding areas including Waghodia, Alkapuri, Fatehgunj, and nearby industrial zones. Contact us to confirm service availability for your specific location.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= FLOATING WHATSAPP BUTTON ============================= -->
+  <a href="https://wa.me/919426371612" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-green-600 text-white p-3 rounded-full hover:bg-green-700 transition-colors shadow-lg shadow-slate-900/5" target="_blank" aria-label="WhatsApp us">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+    </svg>
+    <span class="text-sm font-medium">WhatsApp</span>
+  </a>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="bg-primary/5 border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-12">
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+            </svg>
+            <span class="text-primary font-bold text-lg">Rushika Pest Control</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">Professional pest management solutions for residential and commercial properties since 2018.</p>
+        </div>
+        
+        <div>
+          <h4 class="font-medium text-primary mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-400 hover:text-primary transition-colors">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="mt-8 pt-8 border-t border-slate-200/50 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-400 text-sm">2024 Rushika Pest Control. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="tel:094263 71612" class="text-slate-400 hover:text-primary transition-colors text-sm">094263 71612</a>
+          <a href="https://wa.me/919426371612" class="text-slate-400 hover:text-primary transition-colors text-sm">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================= SCRIPT ============================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    const hamburger = document.querySelector('button[aria-label="Open menu"]');
+    
+    function toggleMobileMenu() {
+      mobileDrawer.classList.toggle('hidden');
+      mobileOverlay.classList.toggle('hidden');
+      const isOpen = !mobileDrawer.classList.contains('hidden');
+      hamburger.setAttribute('aria-expanded', isOpen);
+      if (isOpen) {
+        mobileDrawer.classList.remove('translate-x-full');
+        mobileOverlay.classList.remove('translate-x-full');
+      } else {
+        mobileDrawer.classList.add('translate-x-full');
+        mobileOverlay.classList.add('translate-x-full');
+      }
+    }
+    
+    function hideMobileMenu() {
+      mobileDrawer.classList.add('hidden', 'translate-x-full');
+      mobileOverlay.classList.add('hidden', 'translate-x-full');
+    }
+    
+    // Close mobile menu on link click
+    document.querySelectorAll('#mobileDrawer a').forEach(link => {
+      link.addEventListener('click', hideMobileMenu);
+    });
+    
+    // Intersection Observer for scroll reveal
+    document.addEventListener('DOMContentLoaded', function() {
+      const revealElements = document.querySelectorAll('.accordion-item, .process-step');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+      
+      revealElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

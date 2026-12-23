@@ -1,0 +1,48 @@
+{
+  "niche": "pest control",
+  "tone": "trustworthy, urgent, clean",
+  "tagline": "Protect your home, reclaim your space",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#374151",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "RP",
+  "services": [
+    {
+      "name": "Residential Pest Control",
+      "short": "Targeted treatment for ants, cockroaches, and rodents in homes",
+      "benefit": "Family-safe environment with long-lasting protection"
+    },
+    {
+      "name": "Termite Inspection & Treatment",
+      "short": "Professional detection and barrier treatment for termite prevention",
+      "benefit": "Structural safety and prevention of costly damage"
+    },
+    {
+      "name": "Commercial Pest Management",
+      "short": "Customized plans for offices, restaurants, and retail spaces",
+      "benefit": "Compliance with health regulations and business continuity"
+    },
+    {
+      "name": "Wasp & Bee Removal",
+      "short": "Safe nest removal and relocation of stinging insects",
+      "benefit": "Quick resolution and protection from stings"
+    },
+    {
+      "name": "Bed Bug Extermination",
+      "short": "Heat and chemical treatments to eliminate bed bug infestations",
+      "benefit": "Restful sleep and eradication of persistent pests"
+    },
+    {
+      "name": "Mosquito & Fly Control",
+      "short": "Outdoor and indoor treatments to reduce breeding sites",
+      "benefit": "Disease prevention and reduced insect nuisance"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
